@@ -143,6 +143,35 @@ th, td {
     vertical-align: top;
 }
 
+/* this is for the countdown timer */
+#countdown{
+    background-color: #14213d;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin: 20px auto;
+    max-width: 600px;
+    border-radius: 10px;
+}
+
+#timer{
+    font-size: 20px;
+}
+
+/* this is for the map */
+#header{
+    margin-top: 3in;
+}
+
+#map{
+    width: 100%;
+    max-width: 800px;
+    height: 400px;
+    border: 2px solid #555;
+    margin: 20px auto;
+    margin-top: 0.2in;
+}
+
 /* Tablet screens */
 @media screen and (max-width: 768px) {
 
